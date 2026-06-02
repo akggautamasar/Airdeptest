@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKG Gautam | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#38bdf8;
+}
+
+.hero h2{
+    font-size:1.5rem;
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    color:#94a3b8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#38bdf8;
+    color:#000;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:#38bdf8;
+    margin-bottom:50px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:40px;
+    align-items:center;
+}
+
+.profile{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:#1e293b;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:5rem;
+    margin:auto;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+}
+
+.project h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.8rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>AKG Gautam</h1>
+        <h2>Engineer • Developer • Innovator</h2>
+        <p>
+            Building modern applications, automation systems,
+            cloud deployments, and innovative digital solutions.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <div class="profile">A</div>
+
+        <div>
+            <h3>Hello, I'm AKG Gautam</h3>
+            <br>
+            <p>
+                I am an engineer passionate about technology,
+                cloud infrastructure, web development, automation,
+                AI tools, and solving real-world problems through software.
+            </p>
+            <br>
+            <p>
+                I enjoy building scalable applications, experimenting with
+                new technologies, and creating impactful digital experiences.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+        <div class="skill">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="skill">
+            <h3>Cloud & Hosting</h3>
+            <p>Oracle Cloud, Render, Vercel</p>
+        </div>
+
+        <div class="skill">
+            <h3>Automation</h3>
+            <p>Node.js, APIs, Bots</p>
+        </div>
+
+        <div class="skill">
+            <h3>AI Tools</h3>
+            <p>LLMs, Automation, Productivity</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>SkyAlert</h3>
+            <p>
+                Weather notification and alert platform with SMS integration.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>
+                Personal branding website showcasing skills and achievements.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Cloud Deployments</h3>
+            <p>
+                Hosting applications using Oracle Cloud, Render and Vercel.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact">
+        <p>Email: your@email.com</p>
+        <br>
+        <p>GitHub: <a href="#">github.com/akggautam</a></p>
+        <br>
+        <p>LinkedIn: <a href="#">linkedin.com/in/akggautam</a></p>
+    </div>
+</section>
+
+<footer>
+    © 2026 AKG Gautam. All Rights Reserved.
+</footer>
+
+</body>
+</html>
